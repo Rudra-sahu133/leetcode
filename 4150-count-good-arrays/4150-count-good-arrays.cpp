@@ -5,7 +5,7 @@ public:
         int n = nums.size() ;
         int mx = -1 ;
         for (int i=0; i<n ; i++) mx = max(mx , nums[i]) ;
-        vector<vector<int>> vec(n+1 , vector<int> (100+2 , 0)) ;
+        vector<vector<int>> vec(n+1, vector<int> (100+2 , 0)) ;
         for (int j=1 ; j<= nums[0] ; j++){
             vec[1][j] = 1 ;
         }
