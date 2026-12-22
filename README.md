@@ -254,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/Rudra-sahu133/leetcode/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Rudra-sahu133/leetcode/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rudra-sahu133/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3547-maximum-sum-of-edge-values-in-a-graph](https://github.com/Rudra-sahu133/leetcode/tree/master/3547-maximum-sum-of-edge-values-in-a-graph) |
 | [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/Rudra-sahu133/leetcode/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/Rudra-sahu133/leetcode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Rudra-sahu133/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -309,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/Rudra-sahu133/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Rudra-sahu133/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3525-find-x-value-of-array-ii](https://github.com/Rudra-sahu133/leetcode/tree/master/3525-find-x-value-of-array-ii) |
+| [3547-maximum-sum-of-edge-values-in-a-graph](https://github.com/Rudra-sahu133/leetcode/tree/master/3547-maximum-sum-of-edge-values-in-a-graph) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Rudra-sahu133/leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3574-maximize-subarray-gcd-score](https://github.com/Rudra-sahu133/leetcode/tree/master/3574-maximize-subarray-gcd-score) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Rudra-sahu133/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -537,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1615-maximal-network-rank](https://github.com/Rudra-sahu133/leetcode/tree/master/1615-maximal-network-rank) |
 | [2076-process-restricted-friend-requests](https://github.com/Rudra-sahu133/leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/Rudra-sahu133/leetcode/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
+| [3547-maximum-sum-of-edge-values-in-a-graph](https://github.com/Rudra-sahu133/leetcode/tree/master/3547-maximum-sum-of-edge-values-in-a-graph) |
 ## Tree
 |  |
 | ------- |
