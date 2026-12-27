@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Rudra-sahu133/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/Rudra-sahu133/leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Rudra-sahu133/leetcode/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
+| [3897-maximum-value-of-concatenated-binary-segments](https://github.com/Rudra-sahu133/leetcode/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
 | [3934-smallest-unique-subarray](https://github.com/Rudra-sahu133/leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Rudra-sahu133/leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Rudra-sahu133/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3724-minimum-operations-to-transform-array](https://github.com/Rudra-sahu133/leetcode/tree/master/3724-minimum-operations-to-transform-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Rudra-sahu133/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Rudra-sahu133/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3897-maximum-value-of-concatenated-binary-segments](https://github.com/Rudra-sahu133/leetcode/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Rudra-sahu133/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Rudra-sahu133/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3948-lexicographically-maximum-mex-array](https://github.com/Rudra-sahu133/leetcode/tree/master/3948-lexicographically-maximum-mex-array) |
@@ -426,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/Rudra-sahu133/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/Rudra-sahu133/leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Rudra-sahu133/leetcode/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
+| [3897-maximum-value-of-concatenated-binary-segments](https://github.com/Rudra-sahu133/leetcode/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Rudra-sahu133/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Matrix
 |  |
